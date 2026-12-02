@@ -1,0 +1,13 @@
+{
+  "sitio": "Espinoza & Asociados",
+  "titulo_corto": "Espinoza & Asociados",
+  "responsable": "Espinoza & Asociados, Estudio Jurídico Integral",
+  "domicilio": "Benito Quinquela Martín 108, Zeballos, Florencio Varela, Buenos Aires",
+  "email": "yaninavespinoza@hotmail.com",
+  "telefono": "+54 9 11 5056-8143",
+  "persona": "nosotros",
+  "formulario": false,
+  "btn": "btn-gold",
+  "theme_color": "#081A32",
+  "css": {"fondo": "var(--d2)", "fondo_hero": "var(--d1)", "texto_hero": "#fff", "acento": "var(--gold-l)", "muted": "var(--txt)", "titulos": "var(--head)"}
+}
