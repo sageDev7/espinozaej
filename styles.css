@@ -135,7 +135,7 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 /* ---------- servicios: paneles con foto B/N ---------- */
 #servicios::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/6 - 1px),rgba(255,255,255,.025) calc(100%/6 - 1px),rgba(255,255,255,.025) calc(100%/6));pointer-events:none}
 .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.area{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:480px;padding:2.2rem 2rem;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);isolation:isolate}
+.area{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:520px;padding:4.4rem 2rem 2.2rem;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);isolation:isolate}
 .area,.area.reveal{transition:opacity .9s var(--ease),transform .9s var(--ease),border-color .8s}
 .area::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--img) center/cover no-repeat;filter:grayscale(1) brightness(.6) contrast(1.05);transform:scale(1.02);transition:transform 1.2s var(--ease),filter 1s var(--ease)}
 .area::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,15,30,.1) 0%,rgba(7,21,40,.35) 40%,rgba(5,15,30,.95) 100%);transition:background 1s var(--ease)}
@@ -464,3 +464,21 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 .legal-hero .eyebrow{color:var(--gold-l)}
 .legal h2{color:#fff;font-size:1.75rem}
 .nf{background:linear-gradient(165deg,var(--d3) 0%,var(--d1) 60%,var(--d2) 100%)!important}
+
+/* gestoría: lista del flyer «Automotor» en dos columnas + destacado «Antes de comprar» */
+.planilla-dest{display:flex;align-items:center;gap:1.1rem;margin:0;padding:1.3rem 2.4rem;border-bottom:1px solid var(--line-g);background:rgba(226,188,96,.08)}
+.planilla-dest>i{font-size:1.7rem;color:var(--gold-l)}
+.planilla-dest b{display:block;font-family:var(--head);font-size:1.45rem;font-weight:700;line-height:1.1;color:#fff}
+.planilla-dest span{font-size:.92rem;color:var(--txt-2)}
+.planilla ul{display:grid;grid-template-columns:1fr 1fr;column-gap:2rem;padding:.6rem 2.4rem 1rem}
+.planilla ul li{grid-template-columns:30px 1fr;gap:.9rem;padding:.72rem 0}
+.planilla ul li+li{border-top:0}
+.planilla ul li:nth-child(n+3){border-top:1px solid var(--line)}
+.planilla ul li>i{height:30px;padding-right:.8rem;border-right:2px solid var(--gold);font-size:1.25rem}
+.planilla ul li b{font-family:var(--body);font-size:.92rem;font-weight:700;line-height:1.35;color:#fff}
+.planilla ul li:last-child:nth-child(odd){grid-column:1/-1}
+@media (max-width:768px){
+  .planilla-dest{padding:1.2rem 1.3rem}
+  .planilla ul{grid-template-columns:1fr;padding:.4rem 1.3rem .8rem}
+  .planilla ul li:nth-child(n+2){border-top:1px solid var(--line)}
+}
